@@ -29,3 +29,13 @@ notes/research_plan.md -> math/ -> latex/
 ```
 
 Code is optional and should remain subordinate to the mathematical argument unless the project explicitly becomes computational.
+
+## Coding Guidelines
+
+- Prefer Rust for implementation work. Use Python as a backup, with type checking.
+- Prefer functional code when possible. Relax this guideline when it causes performance issues.
+- Long functions are fine.
+- Avoid inheritance. Object-oriented design is generally discouraged.
+- Avoid excessive code fragmentation. Longer files are acceptable when they keep related logic together.
+- Lint code aggressively. Use Black for Python formatting.
+- Shorter code is almost always better code.
